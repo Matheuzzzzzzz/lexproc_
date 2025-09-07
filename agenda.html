@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex Proc - Agenda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Lex Proc</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="advogados.html">Advogados</a></li>
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="agenda.html" class="active">Agenda</a></li>
+                <li><a href="financeiro.html">Financeiro</a></li>
+                <li><a href="peticionamento.html">Peticionamento</a></li>
+                <li><a href="comunicacao.html">Comunicação</a></li>
+            </ul>
+        </nav>
+        <main>
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Agenda e Prazos</h1>
+                    <div class="theme-switcher">
+                        <span>Tema Escuro</span>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-toggle">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+            </header>
+
+            <div class="card form-card">
+                <h3>Agendar Novo Evento</h3>
+                <form>
+                    <input type="text" placeholder="Título do Evento" required>
+                    <input type="date" required>
+                    <input type="time" required>
+                    <textarea placeholder="Notas do evento..." rows="3"></textarea>
+                    <select>
+                        <option value="">Relacionar a um processo (opcional)</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary">Salvar Evento</button>
+                </form>
+            </div>
+            
+            <div class="card">
+                <h3>Calendário</h3>
+                <div class="calendar-header">
+                    <button class="btn btn-secondary">Mês Anterior</button>
+                    <h2>Setembro 2025</h2>
+                    <button class="btn btn-secondary">Próximo Mês</button>
+                </div>
+                <div class="calendar-grid">
+                    <p>Conteúdo do calendário...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

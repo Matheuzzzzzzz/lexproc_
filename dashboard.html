@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex Proc - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Lex Proc</h2>
+            <ul>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="advogados.html">Advogados</a></li>
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="financeiro.html">Financeiro</a></li>
+                <li><a href="peticionamento.html">Peticionamento</a></li>
+                <li><a href="comunicacao.html">Comunicação</a></li>
+            </ul>
+        </nav>
+        <main>
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Dashboard</h1>
+                    <div class="theme-switcher">
+                        <span>Tema Escuro</span>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-toggle">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+            </header>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Prazos Urgentes</h3>
+                    <ul>
+                        <li><span class="prazo-urgente">Audiência Processo XYZ</span> - 10/09/2025</li>
+                        <li><span class="prazo-proximo">Resposta ao Ofício ABC</span> - 15/09/2025</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Resumo de Processos</h3>
+                    <div class="chart-container">
+                        <p>Gráfico de Status dos Processos (Ativos, Arquivados, Pendentes)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Atalhos Rápidos</h3>
+                <div class="shortcuts">
+                    <a href="processos.html" class="btn btn-primary">Novo Processo</a>
+                    <a href="agenda.html" class="btn btn-primary">Agendar Compromisso</a>
+                    <a href="clientes.html" class="btn btn-primary">Novo Cliente</a>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

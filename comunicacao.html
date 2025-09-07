@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex Proc - Comunicação</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Lex Proc</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="advogados.html">Advogados</a></li>
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="financeiro.html">Financeiro</a></li>
+                <li><a href="peticionamento.html">Peticionamento</a></li>
+                <li><a href="comunicacao.html" class="active">Comunicação</a></li>
+            </ul>
+        </nav>
+        <main>
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Comunicação e Chat</h1>
+                    <div class="theme-switcher">
+                        <span>Tema Escuro</span>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-toggle">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="card chat-container">
+                <div class="chat-sidebar">
+                    <h3>Conversas Recentes</h3>
+                    <ul>
+                        <li><a href="#">Cliente: João Silva</a></li>
+                        <li><a href="#">Advogado: Lucas Martins</a></li>
+                    </ul>
+                </div>
+                <div class="chat-area">
+                    <div class="chat-messages">
+                        <div class="message received">Olá, estou com uma dúvida sobre o processo #12345.</div>
+                        <div class="message sent">Olá! Pode me dizer qual é a sua dúvida?</div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="Escreva sua mensagem...">
+                        <button class="btn btn-primary">Enviar</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

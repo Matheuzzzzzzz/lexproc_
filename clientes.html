@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex Proc - Clientes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Lex Proc</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="clientes.html" class="active">Clientes</a></li>
+                <li><a href="advogados.html">Advogados</a></li>
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="financeiro.html">Financeiro</a></li>
+                <li><a href="peticionamento.html">Peticionamento</a></li>
+                <li><a href="comunicacao.html">Comunicação</a></li>
+            </ul>
+        </nav>
+        <main>
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Gestão de Clientes</h1>
+                    <div class="theme-switcher">
+                        <span>Tema Escuro</span>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-toggle">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+            </header>
+            
+            <div class="card form-card">
+                <h3>Cadastro de Cliente</h3>
+                <form>
+                    <input type="text" placeholder="Nome completo" required>
+                    <input type="text" placeholder="CPF" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <input type="text" placeholder="Telefone">
+                    <input type="text" placeholder="Endereço">
+                    <button type="submit" class="btn btn-primary">Salvar Cliente</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h3>Clientes Cadastrados</h3>
+                <input type="text" placeholder="Buscar cliente..." class="full-width-input">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Status</th>
+                            <th>Processos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>João Silva</td>
+                            <td><span class="status ativo">Ativo</span></td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>Maria Oliveira</td>
+                            <td><span class="status ativo">Ativo</span></td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>Carlos Souza</td>
+                            <td><span class="status inativo">Inativo</span></td>
+                            <td>0</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

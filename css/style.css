@@ -1,0 +1,479 @@
+/* --- Paleta de Cores e Variáveis --- */
+:root {
+    --bg-primary: #F0F4F8; /* Fundo principal */
+    --bg-secondary: #FFFFFF; /* Fundos de cartões e barra lateral */
+    --bg-card: #E3F2FD; /* Fundo de cartões de formulário */
+    --text-color: #334E68; /* Cor do texto principal */
+    --text-light: #8E9FB2; /* Cor de texto mais clara */
+    --border-color: #D3E0EA; /* Cor da borda */
+    --accent-color: #4C96D2; /* Cor de destaque (botões, links) */
+    --accent-hover: #3C72A0; /* Cor de destaque ao passar o mouse */
+    --urgent-color: #EF6F6C; /* Cor para status urgente */
+    --warning-color: #FFC952; /* Cor para status de alerta */
+    --safe-color: #55B776; /* Cor para status de sucesso */
+}
+
+/* --- Tema Escuro --- */
+body.dark-theme {
+    --bg-primary: #121212;
+    --bg-secondary: #1e1e1e;
+    --bg-card: #2a2a2a;
+    --text-color: #e0e0e0;
+    --text-light: #b0b0b0;
+    --border-color: #333;
+    --accent-color: #007bff;
+    --accent-hover: #0056b3;
+    --urgent-color: #dc3545;
+    --warning-color: #ffc107;
+    --safe-color: #28a745;
+}
+
+/* --- Estilos Gerais e Estrutura --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-color);
+    margin: 0;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container { 
+    display: flex; 
+    min-height: 100vh; 
+}
+
+/* --- Barra Lateral (Sidebar) --- */
+.sidebar { 
+    width: 250px; 
+    background-color: var(--bg-secondary); 
+    padding: 20px; 
+    position: fixed; 
+    height: 100%; 
+    overflow-y: auto; 
+    border-right: 1px solid var(--border-color); 
+    transition: background-color 0.3s, border-right 0.3s; 
+}
+
+.sidebar h2 { 
+    color: var(--accent-color); 
+    text-align: center; 
+    margin-bottom: 30px; 
+}
+
+.sidebar ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.sidebar a { 
+    text-decoration: none; 
+    color: var(--text-color); 
+    display: block; 
+    padding: 12px 15px; 
+    border-radius: 4px; 
+    transition: background-color 0.3s, color 0.3s; 
+}
+
+.sidebar a:hover, 
+.sidebar a.active { 
+    background-color: var(--bg-card); 
+    color: var(--text-color); 
+}
+
+.back-link { 
+    display: block; 
+    margin-bottom: 20px; 
+    color: var(--text-light); 
+    text-decoration: none; 
+}
+
+.back-link:hover { 
+    text-decoration: underline; 
+}
+
+/* --- Área de Conteúdo Principal (Main) --- */
+main { 
+    flex-grow: 1; 
+    margin-left: 250px; 
+    padding: 40px; 
+}
+
+.main-header { 
+    background-color: var(--bg-secondary); 
+    padding: 20px 40px; 
+    margin: -40px -40px 20px -40px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); 
+    transition: background-color 0.3s, box-shadow 0.3s; 
+}
+
+.header-content { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    width: 100%; 
+}
+
+.header-content h1 { 
+    margin: 0; 
+    font-size: 1.8em; 
+}
+
+/* --- Cartões (Cards) --- */
+.card { 
+    background-color: var(--bg-secondary); 
+    padding: 25px; 
+    border-radius: 8px; 
+    margin-bottom: 20px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
+    transition: background-color 0.3s, box-shadow 0.3s; 
+}
+
+.card h3 { 
+    margin-top: 0; 
+    border-bottom: 1px solid var(--border-color); 
+    padding-bottom: 10px; 
+    font-size: 1.2em; 
+}
+
+.card-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 20px; 
+}
+
+/* --- Botões e Inputs --- */
+.btn { 
+    padding: 12px 20px; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    transition: background-color 0.3s; 
+    text-decoration: none; 
+    text-align: center; 
+}
+
+.btn-primary { 
+    background-color: var(--accent-color); 
+    color: #fff; 
+}
+
+.btn-primary:hover { 
+    background-color: var(--accent-hover); 
+}
+
+.btn-secondary { 
+    background-color: var(--bg-card); 
+    color: var(--text-color); 
+    border: 1px solid var(--border-color); 
+}
+
+.btn-secondary:hover { 
+    background-color: var(--bg-primary); 
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"], 
+textarea, 
+select, 
+input[type="date"], 
+input[type="time"] {
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 15px; 
+    border: 1px solid var(--border-color); 
+    background-color: var(--bg-primary); 
+    color: var(--text-color); 
+    border-radius: 4px; 
+    box-sizing: border-box; 
+    transition: background-color 0.3s, border-color 0.3s; 
+}
+
+input:focus, 
+textarea:focus { 
+    outline: none; 
+    border-color: var(--accent-color); 
+    box-shadow: 0 0 0 2px rgba(76, 150, 210, 0.2); 
+}
+
+.full-width-input { 
+    width: 100%; 
+}
+
+/* --- Tabelas e Status --- */
+.table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+}
+
+.table th, 
+.table td { 
+    text-align: left; 
+    padding: 15px; 
+    border-bottom: 1px solid var(--border-color); 
+}
+
+.table th { 
+    background-color: var(--bg-card); 
+    font-weight: bold; 
+}
+
+.status { 
+    padding: 4px 10px; 
+    border-radius: 12px; 
+    font-size: 0.8em; 
+    font-weight: bold; 
+    color: #fff; 
+}
+
+.status.ativo { background-color: var(--safe-color); } 
+.status.pendente { background-color: var(--warning-color); } 
+.status.arquivado { background-color: var(--text-light); } 
+.status.pago { background-color: var(--safe-color); } 
+.status.inativo { background-color: var(--urgent-color); }
+
+.prazo-urgente { 
+    color: var(--urgent-color); 
+    font-weight: bold; 
+}
+
+.prazo-proximo { 
+    color: var(--warning-color); 
+}
+
+.prazo-futuro { 
+    color: var(--safe-color); 
+}
+
+/* --- Switch de Tema --- */
+.theme-switcher { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+
+.switch { 
+    position: relative; 
+    display: inline-block; 
+    width: 40px; 
+    height: 24px; 
+}
+
+.switch input { 
+    opacity: 0; 
+    width: 0; 
+    height: 0; 
+}
+
+.slider { 
+    position: absolute; 
+    cursor: pointer; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    bottom: 0; 
+    background-color: var(--text-light); 
+    transition: .4s; 
+    border-radius: 24px; 
+}
+
+.slider:before { 
+    position: absolute; 
+    content: ""; 
+    height: 16px; 
+    width: 16px; 
+    left: 4px; 
+    bottom: 4px; 
+    background-color: white; 
+    transition: .4s; 
+    border-radius: 50%; 
+}
+
+input:checked + .slider { 
+    background-color: var(--accent-color); 
+}
+
+input:checked + .slider:before { 
+    transform: translateX(16px); 
+}
+
+/* --- Estilos do Login --- */
+.login-container { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    padding: 20px; 
+}
+
+.login-card { 
+    text-align: center; 
+    max-width: 400px; 
+    width: 100%; 
+    padding: 40px; 
+}
+
+.login-card .logo { 
+    margin-bottom: 10px; 
+    font-size: 2.5em; 
+    color: var(--accent-color); 
+}
+
+.login-card p { 
+    color: var(--text-light); 
+    margin-bottom: 30px; 
+}
+
+.separator { 
+    display: flex; 
+    align-items: center; 
+    text-align: center; 
+    color: var(--text-light); 
+    margin: 20px 0; 
+}
+
+.separator::before, 
+.separator::after { 
+    content: ''; 
+    flex: 1; 
+    border-bottom: 1px solid var(--border-color); 
+}
+
+.separator:not(:empty)::before { 
+    margin-right: .25em; 
+}
+
+.separator:not(:empty)::after { 
+    margin-left: .25em; 
+}
+
+.theme-switcher-login { 
+    margin-top: 30px; 
+}
+
+/* --- Estilos de Comunicação/Mensagens --- */
+.email-container { 
+    display: flex; 
+    min-height: 70vh; 
+    padding: 0; 
+}
+
+.inbox-list { 
+    width: 300px; 
+    background-color: var(--bg-card); 
+    border-right: 1px solid var(--border-color); 
+    padding: 20px; 
+    overflow-y: auto; 
+}
+
+.inbox-list ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.inbox-list li { 
+    cursor: pointer; 
+    padding: 15px; 
+    border-bottom: 1px solid var(--border-color); 
+    transition: background-color 0.2s; 
+}
+
+.inbox-list li:hover { 
+    background-color: var(--bg-primary); 
+}
+
+.inbox-list li.read h4 { 
+    font-weight: normal; 
+    color: var(--text-light); 
+}
+
+.inbox-list li h4 { 
+    margin: 0 0 5px; 
+}
+
+.inbox-list li p { 
+    margin: 0; 
+    color: var(--text-light); 
+    font-size: 0.9em; 
+}
+
+.message-view { 
+    flex-grow: 1; 
+    padding: 30px; 
+}
+
+.message-view h4, 
+.message-view p { 
+    margin-top: 0; 
+}
+
+.reply-section { 
+    margin-top: 40px; 
+    border-top: 1px solid var(--border-color); 
+    padding-top: 20px; 
+}
+
+/* --- Responsividade --- */
+@media (max-width: 1024px) {
+    /* Ajustes gerais para tablets e telas menores */
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .sidebar h2 {
+        display: none;
+    }
+    
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+    }
+    
+    main {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .main-header {
+        margin: -20px -20px 20px -20px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .header-content .theme-switcher {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Ajustes específicos para smartphones */
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .email-container {
+        flex-direction: column;
+    }
+
+    .inbox-list {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+}

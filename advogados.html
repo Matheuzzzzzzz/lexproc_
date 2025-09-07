@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex Proc - Advogados</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <h2>Lex Proc</h2>
+            <ul>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="advogados.html" class="active">Advogados</a></li>
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="agenda.html">Agenda</a></li>
+                <li><a href="financeiro.html">Financeiro</a></li>
+                <li><a href="peticionamento.html">Peticionamento</a></li>
+                <li><a href="comunicacao.html">Comunicação</a></li>
+            </ul>
+        </nav>
+        <main>
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Gestão de Advogados</h1>
+                    <div class="theme-switcher">
+                        <span>Tema Escuro</span>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-toggle">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+            </header>
+
+            <div class="card form-card">
+                <h3>Cadastro de Advogado</h3>
+                <form>
+                    <input type="text" placeholder="Nome completo" required>
+                    <input type="text" placeholder="Número da OAB" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <input type="text" placeholder="Especialidade">
+                    <button type="submit" class="btn btn-primary">Salvar Advogado</button>
+                </form>
+            </div>
+            
+            <div class="card">
+                <h3>Advogados Cadastrados</h3>
+                <input type="text" placeholder="Buscar advogado..." class="full-width-input">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>OAB</th>
+                            <th>Processos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Ana Souza</td>
+                            <td>12345-MG</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <td>Lucas Martins</td>
+                            <td>67890-SP</td>
+                            <td>3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

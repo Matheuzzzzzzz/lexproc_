@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lex Proc - Mensagens</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <a href="index.html" class="back-link">&larr; Voltar para o Login</a>
+            <div class="theme-switcher-sidebar">
+                <span>Tema Escuro</span>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </nav>
+        <main>
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Mensagens Anônimas</h1>
+                </div>
+            </header>
+            
+            <div class="card email-container">
+                <div class="inbox-list">
+                    <h3>Caixa de Entrada</h3>
+                    <ul>
+                        <li>
+                            <h4>Dúvida sobre Processo - João Silva</h4>
+                            <p>Olá, tenho uma pergunta sobre o processo 12345...</p>
+                        </li>
+                        <li>
+                            <h4>Proposta de Serviço - Maria Santos</h4>
+                            <p>Gostaria de solicitar um orçamento...</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="message-view">
+                    <h4 id="message-subject">Dúvida sobre Processo - João Silva</h4>
+                    <p>De: <span id="message-from">João Silva</span></p>
+                    <p id="message-body">Olá, tenho uma pergunta urgente sobre o andamento do processo #12345. Qual seria o próximo passo?</p>
+
+                    <div class="reply-section">
+                        <h4>Responder</h4>
+                        <form>
+                            <input type="text" placeholder="Assunto:" required>
+                            <textarea placeholder="Escreva sua resposta..." rows="6" required></textarea>
+                            <button type="submit" class="btn btn-primary">Enviar Resposta</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
